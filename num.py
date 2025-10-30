@@ -1,74 +1,31 @@
-"""for i in range(1, 6):
-    for j in range(i):
-     print("*", end=" ")
-    print() """
-"""for n in range(1, 50):
-    if n%3==0 and n%9!=0:
-        print(n)"""
-"""for n in range(1, 101):
-    if n%3==0:
-        continue
-    elif n == 73:
-        break
-    print(n)""""9"
-"""sum = 0
-num = 2
-while num <= 100:
-    sum += num
-    num += 2
-    print(f"the sum of even number is :{sum}"""
-"""a=int(input("enter number:"))
-for n in range(1, 13):
-    b=a*n
-    print(f"{a}*{n}={b}")"""
-"""for a in range(1, 6):
-    print(" " * (5 - a), end="")  # spaces for centering
-    for b in range(a):
-        print("a ", end="")
-    print()"""
-"""for a in range(5, 0, -1):
-    for b in range(a):
-        print("a", end=" ")
-    print()"""
-"""for a in range(1, 6):
-    for b in range(a):
-        print("a", end=" ")
-    print()"""
-"""for a in range(1, 6):
-    for b in range(1, a + 1):
-        print(b, end=" ")
-    print()""""7"
 
 
 
-"""numbers = []
 
-# Ask user to enter 10 numbers
-for i in range(10):
-    num = float(input(f"Enter number {i+1}: "))
-    numbers.append(num)
 
-# Initialize max and min with the first number
-maximum = numbers[0]
-minimum = numbers[0]
 
-# Loop through the list to find max and min
-for num in numbers:
-    if num > maximum:
-        maximum = num
-    if num < minimum:
-        minimum = num
 
-# Display results
-print("Maximum value:", maximum)
-print("Minimum value:", minimum)""""8"
 
 
 
 """for i in range(1, 11):
     for j in range(1, 11):
         print(f"{i*j:4}", end="")
+        
     print()""""1"
+# Program to reverse the digits of an integer using a while loop
+
+"""num = int(input("Enter an integer: "))
+n = abs(num)
+reversed_num = 0
+while n > 0:
+    digit = n % 10          
+    reversed_num = reversed_num * 10 + digit  
+    n //= 10                    
+if num < 0:
+    reversed_num = -reversed_num
+print("The reversed number is:", reversed_num)""""2"
+
 
 """num = int(input("Enter an integer: "))
 reversed_num = 0
@@ -94,34 +51,65 @@ print("Reversed number:", reversed_num)""""3"
         print(num, end=" ")""""4"
 
 
-"""# Factorial using for loop
-n = int(input("Enter a number: "))
-factorial = 1
-
-for i in range(1, n + 1):
-    factorial *= i
-
-print(f"The factorial of {n} is {factorial}")""""5"
-# Factorial using while loop
+# Factorial using for loop
 """n = int(input("Enter a number: "))
 factorial = 1
-i = 1
-
-while i <= n:
+for i in range(1, n + 1):
     factorial *= i
-    i += 1
+print(f"The factorial of {n} is {factorial}")""""5"
 
-print(f"The factorial of {n} is {factorial}")"""
+# Program to calculate the sum of digits of an integer
+"""num = int(input("Enter an integer: "))
+n = abs(num)
+sum_digits = 0
+while n > 0:
+    digit = n % 10      
+    sum_digits += digit  
+    n //= 10             
+print("The sum of digits of", num, "is:", sum_digits)""""6"
+
+
+"""for a in range(1, 6):
+    for b in range(1, a + 1):
+        print(b, end=" ")
+    print()""""7"
+
+"""numbers = []
+# Ask user to enter 10 numbers
+for i in range(10):
+    num = float(input(f"Enter number {i+1}: "))
+    numbers.append(num)
+
+# Initialize max and min with the first number
+maximum = numbers[0]
+minimum = numbers[0]
+
+# Loop through the list to find max and min
+for num in numbers:
+    if num > maximum:
+        maximum = num
+    if num < minimum:
+        minimum = num
+
+# Display results
+print("Maximum value:", maximum)
+print("Minimum value:", minimum)""""8"
+
+"""for n in range(1, 101):
+    if n%3==0:
+        continue
+    elif n == 73:
+        break
+    print(n)""""9"
+
 """# Check if a string is a palindrome using a loop
 text = input("Enter a string: ")
 is_palindrome = True
 length = len(text)
-
 for i in range(length // 2):
     if text[i] != text[length - 1 - i]:
         is_palindrome = False
         break
-
 if is_palindrome:
     print(f'"{text}" is a palindrome.')
 else:
